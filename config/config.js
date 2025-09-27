@@ -1,0 +1,5 @@
+const CONFIG = {
+    GEMINI_API_KEY: 'AIzaSyDdwx7KdRvpeWPUAQY-rLELH9LD-dx6frE',
+    GOOGLE_MAPS_API_KEY: 'AIzaSyCKi2AiWDv1uLF8gsd0za8w4yYosxgHIUo'
+};
+

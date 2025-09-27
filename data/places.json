@@ -1,0 +1,178 @@
+{
+  "jharkhand_destinations": {
+    "waterfalls": [
+      {
+        "name": "Hundru Falls",
+        "location": "Ranchi District",
+        "lat": 23.2964,
+        "lng": 85.5161,
+        "distance_from_ranchi_km": 45,
+        "best_time": "October - February",
+        "highlights": ["98m waterfall", "Picnic spot"],
+        "activities": ["Photography", "Nature walk"]
+      },
+      {
+        "name": "Dassam Falls",
+        "location": "Near Ranchi (Taimara village)",
+        "lat": 23.1846,
+        "lng": 85.4834,
+        "distance_from_ranchi_km": 34,
+        "best_time": "September - March",
+        "highlights": ["10-stream fall"],
+        "activities": ["Family picnic", "Bathing (safe spots)"]
+      },
+      {
+        "name": "Jonha Falls (Gautamdhara)",
+        "location": "40 km from Ranchi",
+        "lat": 23.3650,
+        "lng": 85.6294,
+        "distance_from_ranchi_km": 40,
+        "best_time": "October - February",
+        "highlights": ["Tourist favourite", "Linked to Buddha"],
+        "activities": ["Trekking", "Bathing"]
+      },
+      {
+        "name": "Lodh Falls",
+        "location": "Latehar district",
+        "lat": 23.2040,
+        "lng": 84.9730,
+        "distance_from_ranchi_km": 200,
+        "best_time": "October - February",
+        "highlights": ["Highest falls in Jharkhand (143m)"],
+        "activities": ["Trekking", "Photography"]
+      }
+    ],
+
+    "hill_stations": [
+      {
+        "name": "Netarhat Hill Station",
+        "location": "Latehar District",
+        "lat": 23.4750,
+        "lng": 84.2660,
+        "distance_from_ranchi_km": 155,
+        "best_time": "September - March",
+        "highlights": ["Sunrise, Sunset views", "Dense Pine Forest"],
+        "activities": ["Trekking", "Sunset photography"]
+      },
+      {
+        "name": "Patratu Valley",
+        "location": "40 km from Ranchi",
+        "lat": 23.6768,
+        "lng": 85.2780,
+        "distance_from_ranchi_km": 40,
+        "best_time": "October - March",
+        "highlights": ["Scenic mountain valley road", "Lake nearby"],
+        "activities": ["Drive / Bike ride", "Nature walk"]
+      }
+    ],
+
+    "religious_sites": [
+      {
+        "name": "Baidyanath Jyotirlinga Temple",
+        "location": "Deoghar",
+        "lat": 24.4865,
+        "lng": 86.6995,
+        "distance_from_ranchi_km": 250,
+        "best_time": "Year-round",
+        "highlights": ["One of 12 Jyotirlingas"],
+        "activities": ["Darshan", "Puja rituals"]
+      },
+      {
+        "name": "Parasnath Hills",
+        "location": "Giridih District",
+        "lat": 23.9421,
+        "lng": 86.1511,
+        "distance_from_ranchi_km": 200,
+        "best_time": "October - March",
+        "highlights": ["Most sacred hills for Jains"],
+        "activities": ["Trekking", "Pilgrimage"]
+      },
+      {
+        "name": "Pahari Mandir",
+        "location": "Ranchi city",
+        "lat": 23.3501,
+        "lng": 85.3200,
+        "distance_from_ranchi_km": 0,
+        "best_time": "Year-round",
+        "highlights": ["Lord Shiva hilltop temple"],
+        "activities": ["Climb 468 steps", "City view photography"]
+      },
+      {
+        "name": "Naulakha Mandir",
+        "location": "Deoghar",
+        "lat": 24.4959,
+        "lng": 86.7074,
+        "distance_from_ranchi_km": 252,
+        "best_time": "Year-round",
+        "highlights": ["Historic 146 ft tall temple"],
+        "activities": ["Architecture study", "Darshan"]
+      }
+    ],
+
+    "wildlife": [
+      {
+        "name": "Betla National Park",
+        "location": "Latehar District",
+        "lat": 23.9135,
+        "lng": 84.2140,
+        "distance_from_ranchi_km": 170,
+        "best_time": "October - March",
+        "highlights": ["Tigers, Elephants, Palamau Fort ruins"],
+        "activities": ["Safari", "Birdwatching"]
+      },
+      {
+        "name": "Dalma Wildlife Sanctuary",
+        "location": "Near Jamshedpur",
+        "lat": 22.8948,
+        "lng": 86.2650,
+        "distance_from_ranchi_km": 140,
+        "best_time": "October - March",
+        "highlights": ["Elephants, forest trekking"],
+        "activities": ["Nature hike", "Camping"]
+      },
+      {
+        "name": "Hazaribagh Wildlife Sanctuary",
+        "location": "Hazaribagh",
+        "lat": 23.9966,
+        "lng": 85.3614,
+        "distance_from_ranchi_km": 100,
+        "best_time": "October - March",
+        "highlights": ["Wild bison, leopards"],
+        "activities": ["Safari", "Bird observing"]
+      }
+    ],
+
+    "cultural_sites": [
+      {
+        "name": "Rock Garden",
+        "location": "Ranchi",
+        "lat": 23.3872,
+        "lng": 85.3211,
+        "distance_from_ranchi_km": 0,
+        "best_time": "October - March",
+        "highlights": ["Stone sculpture garden", "City view"],
+        "activities": ["Photography", "Leisure walk"]
+      },
+      {
+        "name": "Tagore Hill",
+        "location": "Ranchi",
+        "lat": 23.3952,
+        "lng": 85.3255,
+        "distance_from_ranchi_km": 0,
+        "best_time": "October - March",
+        "highlights": ["Rabindranath Tagore's retreat"],
+        "activities": ["Hill climb", "Sunset watching"]
+      },
+      {
+        "name": "Tribal Museum",
+        "location": "Ranchi",
+        "lat": 23.3559,
+        "lng": 85.2970,
+        "distance_from_ranchi_km": 5,
+        "best_time": "Year-round",
+        "highlights": ["Rich tribal heritage"],
+        "activities": ["Museum walk", "Education"]
+      }
+    ]
+  }
+}
